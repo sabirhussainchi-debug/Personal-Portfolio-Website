@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio </title>
+
+  <!-- Google Font: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- =========================================
+       1. STICKY NAVBAR (Pure CSS Mobile Menu)
+       ========================================= -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <!-- Brand / Logo -->
+      <a href="#home" class="logo">SH<span>.</span></a>
+
+      <!-- Hidden Checkbox for Pure CSS Mobile Toggle -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation">
+      <label for="menu-toggle" class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <!-- Navigation Links -->
+      <nav class="nav-menu">
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================
+         2. HERO / HOME SECTION
+         ========================================= -->
+    <section id="home" class="hero">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <p class="hero-greeting">Hello, I'm</p>
+          <!-- Replace with your actual full name -->
+          <h1 class="hero-name">Sabir Hussain</h1>
+          <h2 class="hero-tagline">Software Engineering Student | .NET &amp; C# Developer</h2>
+          <p class="hero-intro">
+            I design and build structured, reliable software solutions—from backend web applications in ASP.NET Core and SQL Server to clean, responsive user interfaces.
+          </p>
+          <a href="#projects" class="btn btn-primary">View My Projects</a>
+        </div>
+
+        <div class="hero-image-wrapper">
+          <!-- Replace images/profile.jpg with your own circular headshot -->
+          <img src="images/Profile.png" alt="Profile picture of [Your Full Name]" class="profile-img">
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================
+         3. ABOUT SECTION
+         ========================================= -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-card">
+          <p>
+            I am a passionate Software Engineering student at <strong>KIET, Karachi</strong>, driven by a strong interest in how clean backend architecture and intuitive interfaces come together to solve everyday problems.
+          </p>
+          <p>
+            <strong>Academic Background:</strong> Currently in my 6th semester of the BS Software Engineering program, building a solid technical foundation through core courses including Object-Oriented Programming (OOP), Data Structures &amp; Algorithms (DSA), and Database Management Systems (DBMS).
+          </p>
+          <p>
+            <strong>Career Interests:</strong> .NET and C# backend development, SQL Server database design, full-stack web development, and Artificial Intelligence (AI). Passionate about building efficient, scalable, and maintainable software solutions.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================
+         4. SKILLS SECTION
+         ========================================= -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-grid">
+
+          <!-- Skill 1 -->
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3>HTML</h3>
+            <p>Semantic markup, accessible forms, and structured document layouts.</p>
+            <div class="progress-bar"><div class="progress-fill" style="width: 90%;"></div></div>
+          </article>
+
+          <!-- Skill 2 -->
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                <line x1="3" y1="9" x2="21" y2="9"></line>
+                <line x1="9" y1="21" x2="9" y2="9"></line>
+              </svg>
+            </div>
+            <h3>CSS</h3>
+            <p>Flexbox, CSS Grid, responsive media queries, and custom transitions.</p>
+            <div class="progress-bar"><div class="progress-fill" style="width: 85%;"></div></div>
+          </article>
+
+          <!-- Skill 3 -->
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="8" y="3" width="8" height="5" rx="1"></rect>
+                <rect x="2" y="16" width="8" height="5" rx="1"></rect>
+                <rect x="14" y="16" width="8" height="5" rx="1"></rect>
+                <path d="M12 8v4"></path>
+                <path d="M6 16v-4h12v4"></path>
+              </svg>
+            </div>
+            <h3>UML Diagrams</h3>
+            <p>Use Case, Class, Sequence, and Activity diagrams for software system modeling.</p>
+            <div class="progress-bar"><div class="progress-fill" style="width: 85%;"></div></div>
+          </article>
+
+          <!-- Skill 4 -->
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                <path d="M2 17l10 5 10-5"></path>
+                <path d="M2 12l10 5 10-5"></path>
+              </svg>
+            </div>
+            <h3>Python</h3>
+            <p>Scripting, automation, data handling, and problem-solving exercises.</p>
+            <div class="progress-bar"><div class="progress-fill" style="width: 80%;"></div></div>
+          </article>
+
+          <!-- Skill 5 -->
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                <path d="M9 9h6v6H9z"></path>
+              </svg>
+            </div>
+            <h3>C#</h3>
+            <p>Object-Oriented Programming, memory management, and core algorithms.</p>
+            <div class="progress-bar"><div class="progress-fill" style="width: 80%;"></div></div>
+          </article>
+
+          <!-- Skill 6 -->
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"></path>
+                <rect x="9" y="3" width="6" height="4" rx="1"></rect>
+                <path d="M9 12l2 2 4-4"></path>
+                <line x1="9" y1="17" x2="15" y2="17"></line>
+              </svg>
+            </div>
+            <h3>Project Management</h3>
+            <p>Agile sprints, SDLC planning, task scheduling, and team coordination.</p>
+            <div class="progress-bar"><div class="progress-fill" style="width: 85%;"></div></div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================
+         5. EDUCATION SECTION (Timeline Style)
+         ========================================= -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Education</h2>
+        <div class="timeline">
+
+          <!-- Degree Entry -->
+          <article class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-period">2023 – 2027</span>
+              <h3>BS Software Engineering</h3>
+              <p class="timeline-institute">Karachi Institute of Economics &amp; Technology (KIET), Karachi</p>
+              <p class="timeline-info">
+                Currently in 6th Semester. Relevant Coursework: Object-Oriented Programming (OOP), Data Structures &amp; Algorithms (DSA), Database Management Systems (DBMS), and Web Engineering.
+              </p>
+            </div>
+          </article>
+
+          <!-- College Entry -->
+          <article class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-period">2021 – 2023</span>
+              <h3>Higher Secondary School Certificate (Intermediate)</h3>
+              <p class="timeline-institute">PECHS GOV SCIENCE COLLEGE, Karachi</p>
+              <p class="timeline-info"> 
+                Completed Pre-Engineering / Computer Science studies with strong analytical and mathematical foundations.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================
+         6. PROJECTS SECTION
+         ========================================= -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-grid">
+
+          <!-- Project 1: ApexFitness -->
+          <article class="project-card">
+            <!-- Replace images/project1.jpg with your ApexFitness screenshot -->
+            <img src="images/Project_1.jpg" alt="ApexFitness Web Application Screenshot" class="project-img">
+            <div class="project-body">
+              <h3>ApexFitness</h3>
+              <p>
+                A full-featured gym management web application enabling member registration, workout plan tracking, trainer schedules, and subscription management.
+              </p>
+              <div class="project-tags">
+                <span>ASP.NET Core MVC</span>
+                <span>C#</span>
+                <span>SQL Server</span>
+              </div>
+              <div class="project-actions">
+                <!-- Replace # with your GitHub repository URL -->
+                <a href="https://github.com/sabirhussainchi-debug/Apexfitness.git" target="_blank" rel="noopener" class="btn btn-outline">GitHub Repo</a>                
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Custom C# Data Structures Library -->
+          <article class="project-card">
+            <!-- Replace images/project2.jpg with your C# library screenshot -->
+            <img src="images/Project_2.jpg" alt="Custom C# Data Structures Library Screenshot" class="project-img">
+            <div class="project-body">
+              <h3>Mini Banking Management System Windows form C#</h3>
+              <p>
+                A C# Windows Forms banking system featuring customer account management and core transactions, built with SOLID principles, Strategy/Factory patterns, and SQL storage.
+              </p>
+              <div class="project-tags">
+                <span>C#</span>
+                <span>.NET</span>
+                <span>OOP</span>
+                <span>GitHub</span>
+              </div>
+              <div class="project-actions">
+                <!-- Replace # with your GitHub repository URL -->
+                <a href="https://github.com/sabirhussainchi-debug/Mini-Banking-Management-system.git" target="_blank" rel="noopener" class="btn btn-outline">GitHub Repo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Event Reporting System -->
+          <article class="project-card">
+            <!-- Replace images/project3.jpg with your Event Reporting System screenshot -->
+            <img src="images/Project_3.jpg" alt="Event Reporting System Android App Screenshot" class="project-img">
+            <div class="project-body">
+              <h3>Simple Maze Game</h3>
+              <p>
+               An interactive 2D maze game built with Python and Pygame, allowing players to navigate dynamic labyrinths and visualize real-time shortest-path algorithms.
+              </p>
+              <div class="project-tags">
+                <span>Pygame</span>
+                <span>BFS / Pathfinding</span>
+                <span>Python</span>
+              </div>
+              <div class="project-actions">
+                <!-- Replace # with your GitHub repository URL -->
+                <a href="https://github.com/sabirhussainchi-debug/Simple-Maze-Game.git" target="_blank" rel="noopener" class="btn btn-outline">GitHub Repo</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================
+         7. CONTACT SECTION
+         ========================================= -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Contact Me</h2>
+        <div class="contact-grid">
+
+          <!-- Direct Contact Details -->
+          <div class="contact-info">
+            <h3>Let's Connect</h3>
+            <p>
+              Have a question, project idea, or internship opportunity? Reach out directly using the details below or send a message through the form.
+            </p>
+            <ul class="contact-details">
+              <li><strong>Email:</strong> [sabirhussain.chi@gmail.com]</li>
+              <li><strong>Phone:</strong> [+92 300 0000000]</li>
+              <li><strong>Location:</strong> Karachi, Pakistan</li>
+            </ul>
+
+            <div class="social-links">
+              <!-- Replace # with your actual GitHub and LinkedIn URLs -->
+              <a href="https://github.com/sabirhussainchi-debug" target="_blank" rel="noopener" class="social-icon" aria-label="GitHub">GitHub</a>
+              <a href="https://www.linkedin.com/in/sabir-hussain-298488354/" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn">LinkedIn</a>
+            </div>
+          </div>
+
+          <!-- Contact Form UI (Frontend Only) -->
+          <form class="contact-form" action="#" method="post">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your Full Name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Internship / Project Inquiry" required>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+          </form>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================
+       8. FOOTER
+       ========================================= -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <p class="footer-copy">&copy; 2026 CreateBy SH. All rights reserved.</p>
+
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="footer-socials">
+        <a href="https://github.com/sabirhussainchi-debug" target="_blank" rel="noopener" class="social-icon">GitHub</a>
+        <a href="https://www.linkedin.com/in/sabir-hussain-298488354/" target="_blank" rel="noopener" class="social-icon">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
